@@ -9,6 +9,8 @@ wheels/
 # Virtual environments
 .venv
 
-.toml
+pyproject.toml
 
-.lock
+uv.lock
+
+game_state.jsonl
