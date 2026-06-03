@@ -1,4 +1,4 @@
-import pygame
+import pygame # type: ignore
 from constants import *
 from logger import log_state
 from player import *
@@ -22,12 +22,15 @@ def main():
 
     while True:
         log_state()
-
+        
+        #player.update(dt)
         for event in pygame.event.get():
+            
             if event.type == pygame.QUIT:
                 return
             
         screen.fill("black")
+        player.update(dt)
         player.draw(screen)
         pygame.display.flip()
         
