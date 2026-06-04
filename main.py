@@ -65,6 +65,13 @@ def main():
                 log_event("player_hit")
                 print("Game Over!")
                 sys.exit()
+        for aster in asteroids:
+            for shot in shots:
+                if shot.collides_with(aster):
+                    log_event("asteroid_shot")
+                    aster.split()
+                    #pygame.sprite.Sprite.kill(shot)
+                    shot.kill()
 
 
         pygame.display.flip()
